@@ -371,7 +371,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:37:23.382Z",
+    "last_updated": "2026-12-02T22:00:03.619Z",
     "original_repository_info": {
       "archived": false,
       "description": "📚 A Curated List of Awesome Telegram OSINT Tools, Sites & Resources",
@@ -383,7 +383,7 @@
       "open_issues": 24,
       "owner": "ItIsMeCall911",
       "repo": "Awesome-Telegram-OSINT",
-      "stars": 2964,
+      "stars": 2966,
       "topics": [
         "awesome",
         "awesome-list",
